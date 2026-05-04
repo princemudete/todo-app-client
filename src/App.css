@@ -1,0 +1,81 @@
+.app-shell {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+header {
+  margin-bottom: 24px;
+}
+
+header h1 {
+  margin: 0 0 8px;
+}
+
+.todo-form,
+.todo-card {
+  background: #ffffff;
+  border: 1px solid #dbe2f0;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.todo-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.todo-form input,
+.todo-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  font-size: 1rem;
+}
+
+.todo-form textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.todo-form button {
+  margin-top: 14px;
+  background: #4338ca;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 18px;
+}
+
+.todo-meta {
+  display: flex;
+  justify-content: space-between;
+  color: #64748b;
+  font-size: 0.9rem;
+  margin-top: 12px;
+}
+
+.todo-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.todo-actions button {
+  flex: 1;
+  border: none;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.todo-actions button.danger {
+  background: #ef4444;
+  color: white;
+}
+
+.todo-card.completed {
+  border-color: #a7f3d0;
+}
